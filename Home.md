@@ -16,7 +16,7 @@ This example cookbook installs software from the Chocolatey public feed.<br/>
 It is NOT recommended that organisations use the public feed ([More Information](https://docs.chocolatey.org/en-us/community-repository/community-packages-disclaimer)).<br/>
 There are many options for hosting your own Chocolatey packages, but that discussion is outside the scope of this article.
 
-The cookbook is set up to be tested using Chef Zero using either Azure Pipelines or Github Actions.<br/>
+The cookbook is set up to be tested with Chef Zero on either Azure Pipelines or Github Actions.<br/>
 The cookbook may also be extended to support Test Kitchen or other CI providers in future.
 
 There may be changes required when using the cookbook with a Chef Server.
