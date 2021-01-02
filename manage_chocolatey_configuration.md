@@ -63,7 +63,7 @@ default['manage_chocolatey']['config_settings'] => [
 ```
 
 ## configure_sources
-When configure_sources is set to true, the cookbook will attempt to add the source(s) defined in then ['manage_chocolatey']['sources'] attribute.<br/>
+When configure_sources is set to true, the cookbook will attempt to add the source(s) defined in then `['manage_chocolatey']['sources']` attribute.<br/>
 For example : 
 ```ruby
 default['manage_chocolatey']['sources'] => [
