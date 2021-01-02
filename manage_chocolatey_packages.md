@@ -88,5 +88,5 @@ default['manage_chocolatey']['safe_updates'] = [
 ```
 
 ## ignore_failure
-When the ignore_failure property is set to true, Chef will ignore failed package installations.
+When the ignore_failure property is set to true, Chef will ignore failed package installations.<br/>
 This means that a single failed package will not end the Chef run before other package installs can be completed.
