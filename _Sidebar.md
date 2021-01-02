@@ -1,3 +1,6 @@
+### Overview
+- [Getting Started](https://github.com/petesisk/manage_chocolatey/wiki/Getting-Started)
+
 ### Recipes
 - [Using the recipe](https://github.com/petesisk/manage_chocolatey/wiki/Recipes)
 
