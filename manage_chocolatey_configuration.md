@@ -26,6 +26,56 @@ manage_chocolatey_configuration 'lolpants'
 ```
 Have fun with it.
 
+## enable_features
+When enable_features is set to true, the cookbook will attempt to enable each of the settings defined in the `['manage_chocolatey']['enabled_features']` attribute.<br/>
+For example : 
+```ruby
+default['manage_chocolatey']['enabled_features'] = [
+  'checksumFiles',
+  'autoUninstaller',
+  'allowGlobalConfirmation',
+  'powershellHost'
+]
+```
+
+## disabled_features
+When disabled_features is set to true, the cookbook will attempt to disable each of the settings defined in the `['manage_chocolatey']['disabled_features']` attribute.<br/>
+For example : 
+```ruby
+default['manage_chocolatey']['disabled_features'] = [
+  'exitOnRebootDetected',
+  'failOnAutoUninstaller',
+  'failOnStandardError',
+  'allowEmptyChecksums'
+]
+```
+
+## configure_settings
+When config_settings is set to true, the cookbook will attempt to apply each of the settings defined in the `['manage_chocolatey']['config_settings']` attribute.<br/>
+For example : 
+```ruby
+default['manage_chocolatey']['config_settings'] => [
+  {
+    'name' => 'commandExecutionTimeoutSeconds',
+    'value' => '14400'
+  },
+]
+```
+
+## configure_sources
+When configure_sources is set to true, the cookbook will attempt to add the source(s) defined in then ['manage_chocolatey']['sources'] attribute.<br/>
+For example : 
+```ruby
+default['manage_chocolatey']['sources'] => [
+  {
+    'source_name' => 'example_source',
+    'source_url' => 'https://example_source.com',
+    'admin_only' => false,
+    'allow_self_service' => false
+  },
+]
+```
+
 ## Applying properties selectively
 One advantage of declaring properties for the resource is that it becomes possible to do so conditionally.<br/>
 So, for example one could do something like this : 
