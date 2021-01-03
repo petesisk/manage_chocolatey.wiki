@@ -2,7 +2,7 @@
 
 This cookbook serves as an example or a starting point. It is not expected that anyone would use the cookbook 'as is' in anything other than a lab setting.<br/>
 
-The first thing a user of this cookbook should do is create a copy of the repo, or import the cookbook into their own Chef repo<br/>
+The first thing a user of this cookbook should do is create a copy of the repo, or import the cookbook into their own Chef repo.<br/>
 They can then ensure that attributes and resources are set up correctly for their own requirements.
 
 ## What does the cookbook NOT do?
