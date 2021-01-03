@@ -48,6 +48,6 @@ default['manage_chocolatey'] = {
 Then loop through it in the recipe :
 ```ruby
 node['manage_chocolatey']['windows10_installs'].each do |name|
-    node.default['manage_chocolatey']['installs'] << name
-  end
+  node.default['manage_chocolatey']['installs'] << name
+end
 ```
